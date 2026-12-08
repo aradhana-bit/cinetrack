@@ -6,6 +6,12 @@
 
 <div align="center">
 
+**[Live Demo](https://cinetrack-eta-three.vercel.app)** · [Source Code](https://github.com/aradhana-bit/cinetrack)
+
+</div>
+
+<div align="center">
+
 # CineTrack
 
 **A movie discovery and watchlist workspace built with React and modern frontend tooling.**
