@@ -4,7 +4,7 @@
 
 **A movie discovery and watchlist workspace built with React and modern frontend tooling.**
 
-<img src="https://img.shields.io/badge/ARADHANA%20%7C%20PROJECT-98334A?style=for-the-badge" alt="Aradhana project" />
+<img src="https://img.shields.io/badge/CINETRACK-7C3AED?style=for-the-badge" alt="cinetrack theme" />
 
 [Repository](https://github.com/aradhana-bit/cinetrack) · [GitHub Profile](https://github.com/aradhana-bit)
 
