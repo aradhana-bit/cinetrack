@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="README-BANNER.svg" alt="cinetrack — Building ideas into reality" width="100%" />
+
+</div>
+
+<div align="center">
+
 # CineTrack
 
 **A movie discovery and watchlist workspace built with React and modern frontend tooling.**
