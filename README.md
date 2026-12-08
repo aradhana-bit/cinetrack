@@ -1,16 +1,14 @@
+<div align="center">
+
 # CineTrack
 
-<p align="center">
-  <strong>Discover. Track. Organize. Your personal space for movies.</strong>
-</p>
+**A movie discovery and watchlist workspace built with React and modern frontend tooling.**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Redux_Toolkit-State_Management-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
-  <img src="https://img.shields.io/badge/React_Router-Routing-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white" />
-</p>
+<img src="https://img.shields.io/badge/ARADHANA%20%7C%20PROJECT-98334A?style=for-the-badge" alt="Aradhana project" />
+
+[Repository](https://github.com/aradhana-bit/cinetrack) · [GitHub Profile](https://github.com/aradhana-bit)
+
+</div>
 
 ---
 
